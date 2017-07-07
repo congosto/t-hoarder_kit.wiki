@@ -2,6 +2,10 @@
 
 ## 1. What is needed to work with t-hoarder_kit
 
+It works on Python 2.7.12 or newer. Python 3.x not supported
+
+Dependencies: tweepy
+
 ### 1.1. Software requirements
 
 ### 1.2. Install t-hoarder_kit
