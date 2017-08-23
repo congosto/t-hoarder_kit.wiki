@@ -1,43 +1,17 @@
-# Welcome to the t-hoarder_kit wiki!
+# Welcome to t-hoarder_kit wiki!
 
-## 1. What is needed to work with t-hoarder_kit
+## About t-hoarder_kit
 
+It's a basic set of tools to get Twitter information and process it.
 
-### 1.1. Software requirements
+This information can be information for **users** or searches of tweets containing some **keywords**. The data obtained can be processed to obtain the most **frequent entities**, the most **widespread messages** and even to **classify** them by a set of topics. It also provides information to generate the **graphs of connections** between users of **follow-following** connections and interactions such as **retweets**, **replies** or **mentions**.
 
-It works on Python 2.7.12 or newer. Python 3.x not supported
-
-Dependencies: [tweepy](https://github.com/tweepy/tweepy)
-
-
-
-### 1.2. Install t-hoarder_kit
-
-#### 1.2.1. Using a virtual machine
-
-#### 1.2.2. Using Linux
-
-**Install tweepy**
-
-The easiest way to install the latest version is by using pip/easy_install to pull it from PyPI:
-
-    pip install tweepy
-
-You may also use Git to clone the repository from Github and install it manually:
-
-    git clone https://github.com/tweepy/tweepy.git
-    cd tweepy
-    python setup.py install
-
-#### 1.2.3. Using Windows
-
-## 2. Environment
-
-## 3. Working with t-hoarder_kit
-
-### 3.1. Using menu
-
-### 3.2. Using command line
+## What can you do with t-hoarder_kit?
 
 
 
+[Requirements and installation](Requirements-and-installation)
+
+[Credentials to access the Twitter API](Credentials-to-access-the-Twitter-API)
+
+[How to use t-hoarder_kit?](How-to-use-t-hoarder_kit?)
