@@ -8,7 +8,19 @@ This information can be information for **users** or searches of tweets containi
 
 ## What can you do with t-hoarder_kit?
 
-### Get a user token access
+### Get users access token
+
+The Twitter API uses [OAuth protocol](https://en.wikipedia.org/wiki/OAuth), a standard delegated access protocol. This implies that access has to be done through one app-user pair. Access token are obtained when a user gives   permission to an application to access the Twitter API through it.
+
+[Learn more about how to create an app to access the Twitter API](Learn-more-about-how-to-create-an-app) 
+
+![token access](https://user-images.githubusercontent.com/306173/29621918-57263adc-8822-11e7-9f05-ec045e4d9541.png)
+
+The t-hoarder_kit scripts can be run in parallel. For each of the instances an app-user pair is needed. This can be solved by having many apps and one user or having one app and multiple users. In both cases the app-user pair is needed to obtain the access token. The maximum number of parallel operations that can be executed will be the number of access token available
+
+![token access types](https://user-images.githubusercontent.com/306173/29621824-1d6f23a8-8822-11e7-9e57-3aae4326894e.png)
+
+With t-hoarder_kit you can get as many access token as app-user pairs as available
 
 ### Get users information
 
