@@ -8,7 +8,49 @@ This information can be information for **users** or searches of tweets containi
 
 ## What can you do with t-hoarder_kit?
 
+### Get a user token access
 
+### Get users information
+
+#### Profile
+
+#### Followers
+
+#### Following
+
+#### Relations
+
+#### Tweets
+
+#### H_index
+
+### Get Tweets
+
+#### Make a query on Twitter
+
+#### On real time
+
+### Generate relations graph 
+
+#### Generate the declared relations 
+
+(followers or following or both)
+
+#### Generate the dynamic relations graph 
+
+(RT | reply | mentions)
+
+### Processing tweets
+
+#### Sort
+
+#### Entities
+
+#### classify
+
+#### Users
+
+#### Spread
 
 [Requirements and installation](Requirements-and-installation)
 
