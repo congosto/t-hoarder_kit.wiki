@@ -14,11 +14,11 @@ The Twitter API uses [OAuth protocol](https://en.wikipedia.org/wiki/OAuth), a st
 
 [Learn more about how to create an app to access the Twitter API](Learn-more-about-how-to-create-an-app) 
 
-![token access](https://user-images.githubusercontent.com/306173/29621918-57263adc-8822-11e7-9f05-ec045e4d9541.png)
+![access_token](https://user-images.githubusercontent.com/306173/29621918-57263adc-8822-11e7-9f05-ec045e4d9541.png)
 
-The t-hoarder_kit scripts can be run in parallel. For each of the instances an app-user pair is needed. This can be solved by having many apps and one user or having one app and multiple users. In both cases the app-user pair is needed to obtain the access token. The maximum number of parallel operations that can be executed will be the number of access token available
+The t-hoarder_kit scripts can be run in parallel. For each of the instances one app-user pair is needed. This can be solved by having many apps and one user or having one app and multiple users. In both cases the app-user pair is needed to obtain the access token. The maximum number of parallel operations that can be executed will be the number of access token available
 
-![token access types](https://user-images.githubusercontent.com/306173/29621824-1d6f23a8-8822-11e7-9e57-3aae4326894e.png)
+![access_token_tipos](https://user-images.githubusercontent.com/306173/29627258-ce4fa77e-8831-11e7-8673-0a5a55ae6800.png)
 
 With t-hoarder_kit you can get as many access token as app-user pairs as available
 
