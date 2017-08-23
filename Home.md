@@ -24,9 +24,16 @@ With t-hoarder_kit you can get as many access token as app-user pairs as availab
 
 ### Get users information
 
+T-hoarder_kit can obtain from users their profile, their relationships, their tweets or their impact capacity.
+
+For reasons of compatibility the format of the user profiles is the same even if they are obtained from different options (profile, follower, following or relation). The data obtained are: Id user, screen_name, net, relation, num. Followers, num. Following, num, statuses, num. Lists, join date, name, time zone, location, web, avatar, bio, timestamp. The **net** and **relation** fields only make sense in the follower, following or relation options and have the same value in the case of profile.
+
 #### Profile
+Given a list of users, it is possible to obtain their proofiles. The **net** and **relation** fields in this case always have the same value. **Net** will be the screen name and **relation** will contain root...
 
 #### Followers
+
+Given a list of users, it is possible to obtain the profiles of their followers timestamp: Id user, screen_name, num. followers, num. following, num, statuses, num. lists, join date, name, time zone, location, web, avatar, bio, timestamp
 
 #### Following
 
