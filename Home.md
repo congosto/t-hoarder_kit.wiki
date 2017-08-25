@@ -47,11 +47,23 @@ Given a list of users it is possible to download the profiles which they are fol
 ![followers-following](https://user-images.githubusercontent.com/306173/29712684-4f39a848-899b-11e7-97be-8728a1d9a2d4.jpg)
 
 Given a list of users it is possible to download the profiles of their followers and those who are following. When a user is given the two relations "followed" and "following" then the relationship is called "friend". In this case the value of **relation** can be "follower", "following" or "friend" and **net** will indicate which user is follower, following or friend.
-#### Tweets
-
-#### H_index
 
 ### Get Tweets
+
+Given a list of users it is possible to download the most recent 3200 tweets published, providing the following data for each tweet:
+
+      Id tweet, date, author, text, app, id user, followers, following, stauses, location, urls, geolocation, RT count, Retweed, in reply, favorite count, quoted
+
+This method is very interesting to analyze the activity and the impact of the users with the data RT count and favorite count.
+
+### Get H-index
+The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about [h-index](https://en.wikipedia.org/wiki/H-index)
+
+![h_index](https://user-images.githubusercontent.com/306173/29713211-de106186-899d-11e7-895e-fc19b08e7a57.png)
+
+This measure can be applied to determine the impact of a user's tweets by substituting the concept "RT" instead of "citation"
+
+For example, if a user has an h-index of 40, it indicates that he has at least 40 tweets that have been re-tweeted at least 40 times. The h-index of most users is below 4
 
 #### Make a query on Twitter
 
