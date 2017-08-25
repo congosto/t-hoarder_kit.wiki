@@ -1,3 +1,14 @@
+* [Get users access token](#get-users-access-token)
+* [Get user's information](#get-users-information)
+  * [Get user's profiles](#get-users-profiles)
+  * [Followers](#followers)
+  * [Following](#following)
+  * [Get user's relations](#get-users-relations)
+  * [Tweets](#tweets)
+  * [H-index](#h-index)
+* [Get tweets](#get-tweets)
+  * [Make a query on Twitter](#make-a-query-on-twitter)
+  * [Get tweets on real time](#get-tweets-on-real-time)
 
 ### Get users access token
 
