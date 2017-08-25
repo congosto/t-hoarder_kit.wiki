@@ -68,7 +68,7 @@ For example, if a user has an h-index of 40, it indicates that he has at least 4
 
 ### Get tweets
 
-With t-hoarder_kit you can retrieve tweets containing a set of keywords. This can be done in two ways: by making a Twitter query or capturing them in real time. 
+With t-hoarder_kit you can retrieve tweets containing a set of keywords. This can be done in two ways: by making a Twitter query or capturing them in real time. In both cases the output format will be the same.
 
 The Twitter API has a time constraint for retrieving tweets. Through its Gnip service it is possible to overcome this limitations but it is a payment option (quite expensive).
 
@@ -88,7 +88,11 @@ Although not very well known, it is also valid the advanced query of Twitter.
 ![advanced_search](https://user-images.githubusercontent.com/306173/29719466-6c38dfac-89b6-11e7-8a1a-d289c94137c3.png)
 
 
-#### On real time
+#### Get tweets on real time
+
+A comma-separated list of phrases which will be used to determine what Tweets will be delivered on the stream. A phrase may be one or more terms separated by spaces, and a phrase will match if all of the terms in the phrase are present in the Tweet, regardless of order and ignoring case. By this model, you can think of commas as logical ORs, while spaces are equivalent to logical ANDs (e.g. ‘the twitter’ is the AND twitter, and ‘the,twitter’ is the OR twitter).
+
+To know all the filtering criteria of tweets it is recommended to read [this document of the Twitter API](https://dev.twitter.com/streaming/overview/request-parameters#track)
 
 ### Generate relations graph 
 
