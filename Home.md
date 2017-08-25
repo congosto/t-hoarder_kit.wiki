@@ -8,8 +8,19 @@ This information can be information for **users** or searches of tweets containi
 
 ## Requirements and installation
 
-[Requirements and installation](Requirements-and-installation)
+- [Requirements](Requirements)
+- [Installation](installation)
+
 ## What can you do with t-hoarder_kit?
+
+- [Retrieve information from Twitter](Retrieve-information-from-Twitter)
+- [Generate relations graph](Generate-relations-graph)
+- [Processing tweets](Processing-tweets)
+
+## Usage
+
+- [Credentials to access the Twitter API](Credentials-to-access-the-Twitter-API)
+- [How to use t-hoarder_kit?](How-to-use-t-hoarder_kit?)
 
 ### Get users access token
 
@@ -121,8 +132,3 @@ T-hoarder_kit generates files in   [gdf format](https://gephi.org/users/supporte
 
 #### Spread
 
-
-
-[Credentials to access the Twitter API](Credentials-to-access-the-Twitter-API)
-
-[How to use t-hoarder_kit?](How-to-use-t-hoarder_kit?)
