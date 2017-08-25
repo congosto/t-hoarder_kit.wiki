@@ -1,3 +1,4 @@
+**SUMARY**
 * [Get users access token](#get-users-access-token)
 * [Get user's information](#get-users-information)
   * [Profiles](#profiles)
