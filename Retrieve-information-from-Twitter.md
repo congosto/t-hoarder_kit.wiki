@@ -1,9 +1,9 @@
 * [Get users access token](#get-users-access-token)
 * [Get user's information](#get-users-information)
-  * [Get user's profiles](#get-users-profiles)
+  * [Profiles](#profiles)
   * [Followers](#followers)
   * [Following](#following)
-  * [Get user's relations](#get-users-relations)
+  * [Relations](#relations)
   * [Tweets](#tweets)
   * [H-index](#h-index)
 * [Get tweets](#get-tweets)
@@ -36,7 +36,7 @@ In some cases there may be data that are not relevant and always have the same v
 
 The fields **net** and **relation** are associated to the connections between users, which may not exist according to the type of information that has been requested.
 
-#### Get user's profiles
+#### Profiles
 Given a list of users it is possible to download their profiles. In this case there is no connection information between them and  **net** and **relation** fields will always have the same value.
 
 #### Followers
@@ -45,7 +45,7 @@ Given a list of users it is possible to download the profiles of their followers
 #### Following
 Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** who is his follower.
 
-#### Get user's relations
+#### Relations
 ![followers-following](https://user-images.githubusercontent.com/306173/29712684-4f39a848-899b-11e7-97be-8728a1d9a2d4.jpg)
 
 Given a list of users it is possible to download the profiles of their followers and those who are following. When a user is given the two relations "followed" and "following" then the relationship is called "friend". In this case the value of **relation** can be "follower", "following" or "friend" and **net** will indicate which user is follower, following or friend.
