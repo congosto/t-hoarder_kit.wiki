@@ -22,7 +22,7 @@ The t-hoarder_kit scripts can be run in parallel. For each of the instances one 
 
 With t-hoarder_kit you can get as many access token as app-user pairs as available
 
-### Get user information
+### Get user's information
 
 T-hoarder_kit can obtain from users their profile, their relationships, their tweets or their impact capacity.
 
@@ -34,39 +34,46 @@ In some cases there may be data that are not relevant and always have the same v
 
 The fields **net** and **relation** are associated to the connections between users, which may not exist according to the type of information that has been requested.
 
-#### Get user profiles
-Given a list of users it is possible to download their profiles. In this case there is no connection information between them and the **net** and **relation** fields will always have the same value.
+#### Get user's profiles
+Given a list of users it is possible to download their profiles. In this case there is no connection information between them and  **net** and **relation** fields will always have the same value.
 
 #### Get user followers
-Given a list of users it is possible to download the profiles of their followers. In this case there is a type of connection link. The value of **relation** will be "follower" and **net** will indicate which user are followers.
+Given a list of users it is possible to download the profiles of their followers. In this case there is a type of connection link. The value of **relation** will be "follower" and **net** who is following.
 
-#### Get user following
-Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** will indicate the user who is following them.
+#### Get user's following
+Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** who is his follower.
 
-#### Get user relations
+#### Get user's relations
 ![followers-following](https://user-images.githubusercontent.com/306173/29712684-4f39a848-899b-11e7-97be-8728a1d9a2d4.jpg)
 
 Given a list of users it is possible to download the profiles of their followers and those who are following. When a user is given the two relations "followed" and "following" then the relationship is called "friend". In this case the value of **relation** can be "follower", "following" or "friend" and **net** will indicate which user is follower, following or friend.
 
-#### Get user tweets
+#### Get user's tweets
 
 Given a list of users it is possible to download the most recent 3200 tweets published, providing the following data for each tweet:
 
       Id tweet, date, author, text, app, id user, followers, following, stauses, location, urls, geolocation, RT count, Retweed, in reply, favorite count, quoted
 
-This method is very interesting to analyze the activity and the impact of the users with the data RT count and favorite count.
+This method is very useful to analyse the users's activity and impact, thanks to the fields "RT count" and "favorite" count.
 
-### Get user H-index
+### Get user's H-index
 
 The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about h-index pulsar [aquí](https://en.wikipedia.org/wiki/H-index)
 
 ![h_index](https://user-images.githubusercontent.com/306173/29713211-de106186-899d-11e7-895e-fc19b08e7a57.png)
 
-This measure can be applied to determine the impact of a user's tweets by substituting the concept "RT" instead of "citation"
+This measure can be applied to determine the impact of a user's tweets replacing the concept "citation" by "RT" and "Paper" by  "tweet".
 
 For example, if a user has an h-index of 40, it indicates that he has at least 40 tweets that have been re-tweeted at least 40 times. The h-index of most users is below 4
 
 ### Get tweets
+
+With t-hoarder_kit you can retrieve tweets containing a set of keywords. This can be done in two ways: by making a Twitter query or capturing them in real time. 
+
+The Twitter API has a time constraint for retrieving tweets. Through its Gnip service it is possible to overcome this limitations but it is a payment option (quite expensive).
+
+![ratelimit](https://user-images.githubusercontent.com/306173/29718023-a4e2c50c-89b1-11e7-966e-9fcfdde17251.PNG)
+
 
 #### Make a query on Twitter
 
