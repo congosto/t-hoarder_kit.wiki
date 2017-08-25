@@ -1,4 +1,4 @@
-[TOC]
+
 # Welcome to t-hoarder_kit wiki!
 ## About t-hoarder_kit
 
@@ -6,6 +6,9 @@ It's a basic set of tools to get Twitter information and process it.
 
 This information can be information for **users** or searches of tweets containing some **keywords**. The data obtained can be processed to obtain the most **frequent entities**, the most **widespread messages** and even to **classify** them by a set of topics. It also provides information to generate the **graphs of connections** between users of **follow-following** connections and interactions such as **retweets**, **replies** or **mentions**.
 
+## Requirements and installation
+
+[Requirements and installation](Requirements-and-installation)
 ## What can you do with t-hoarder_kit?
 
 ### Get users access token
@@ -37,10 +40,10 @@ The fields **net** and **relation** are associated to the connections between us
 #### Get user's profiles
 Given a list of users it is possible to download their profiles. In this case there is no connection information between them and  **net** and **relation** fields will always have the same value.
 
-#### Get user followers
+#### Followers
 Given a list of users it is possible to download the profiles of their followers. In this case there is a type of connection link. The value of **relation** will be "follower" and **net** who is following.
 
-#### Get user's following
+#### Following
 Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** who is his follower.
 
 #### Get user's relations
@@ -48,7 +51,7 @@ Given a list of users it is possible to download the profiles which they are fol
 
 Given a list of users it is possible to download the profiles of their followers and those who are following. When a user is given the two relations "followed" and "following" then the relationship is called "friend". In this case the value of **relation** can be "follower", "following" or "friend" and **net** will indicate which user is follower, following or friend.
 
-#### Get user's tweets
+#### Tweets
 
 Given a list of users it is possible to download the most recent 3200 tweets published, providing the following data for each tweet:
 
@@ -56,7 +59,7 @@ Given a list of users it is possible to download the most recent 3200 tweets pub
 
 This method is very useful to analyse the users's activity and impact, thanks to the fields "RT count" and "favorite" count.
 
-### Get user's H-index
+#### H-index
 
 The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about h-index pulsar [aquí](https://en.wikipedia.org/wiki/H-index)
 
@@ -118,7 +121,7 @@ T-hoarder_kit generates files in   [gdf format](https://gephi.org/users/supporte
 
 #### Spread
 
-[Requirements and installation](Requirements-and-installation)
+
 
 [Credentials to access the Twitter API](Credentials-to-access-the-Twitter-API)
 
