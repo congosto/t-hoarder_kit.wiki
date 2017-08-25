@@ -22,7 +22,7 @@ The t-hoarder_kit scripts can be run in parallel. For each of the instances one 
 
 With t-hoarder_kit you can get as many access token as app-user pairs as available
 
-### Get users information
+### Get user information
 
 T-hoarder_kit can obtain from users their profile, their relationships, their tweets or their impact capacity.
 
@@ -34,21 +34,21 @@ In some cases there may be data that are not relevant and always have the same v
 
 The fields **net** and **relation** are associated to the connections between users, which may not exist according to the type of information that has been requested.
 
-#### Profile
+#### Get user profiles
 Given a list of users it is possible to download their profiles. In this case there is no connection information between them and the **net** and **relation** fields will always have the same value.
 
-#### Followers
+#### Get user followers
 Given a list of users it is possible to download the profiles of their followers. In this case there is a type of connection link. The value of **relation** will be "follower" and **net** will indicate which user are followers.
 
-#### Following
+#### Get user following
 Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** will indicate the user who is following them.
 
-#### Relations
+#### Get user relations
 ![followers-following](https://user-images.githubusercontent.com/306173/29712684-4f39a848-899b-11e7-97be-8728a1d9a2d4.jpg)
 
 Given a list of users it is possible to download the profiles of their followers and those who are following. When a user is given the two relations "followed" and "following" then the relationship is called "friend". In this case the value of **relation** can be "follower", "following" or "friend" and **net** will indicate which user is follower, following or friend.
 
-### Get Tweets
+#### Get user tweets
 
 Given a list of users it is possible to download the most recent 3200 tweets published, providing the following data for each tweet:
 
@@ -56,14 +56,17 @@ Given a list of users it is possible to download the most recent 3200 tweets pub
 
 This method is very interesting to analyze the activity and the impact of the users with the data RT count and favorite count.
 
-### Get H-index
-The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about [h-index](https://en.wikipedia.org/wiki/H-index)
+### Get user H-index
+
+The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about h-index pulsar [aquí](https://en.wikipedia.org/wiki/H-index)
 
 ![h_index](https://user-images.githubusercontent.com/306173/29713211-de106186-899d-11e7-895e-fc19b08e7a57.png)
 
 This measure can be applied to determine the impact of a user's tweets by substituting the concept "RT" instead of "citation"
 
 For example, if a user has an h-index of 40, it indicates that he has at least 40 tweets that have been re-tweeted at least 40 times. The h-index of most users is below 4
+
+### Get tweets
 
 #### Make a query on Twitter
 
