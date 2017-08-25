@@ -1,4 +1,4 @@
-## Retrieve information from Twitter
+
 ### Get users access token
 
 The Twitter API uses [OAuth protocol](https://en.wikipedia.org/wiki/OAuth), a standard delegated access protocol. This implies that access has to be done through one app-user pair. Access token are obtained when a user gives   permission to an application to access the Twitter API through it.
