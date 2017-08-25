@@ -74,8 +74,19 @@ The Twitter API has a time constraint for retrieving tweets. Through its Gnip se
 
 ![ratelimit](https://user-images.githubusercontent.com/306173/29718023-a4e2c50c-89b1-11e7-966e-9fcfdde17251.PNG)
 
+When downloading a user's tweets the time restriction depends on their activity. For example, a user who publishes 400 tweets per day will be able to recover 8 days ago while a user who publishes on average 4 tweets a day could recover almost two years ago.
+
+If you make a Twitter query (using the REST API, method SEARCH) you will get the tweets from a week back.
+
+In the case of obtaining the tweets in real time (using the Streaming API), the data are collected continuously from the moment they are requested
 
 #### Make a query on Twitter
+The way to perform the queries is the same that is done in the web interface of Twitter. The most common is to query for a set of words separated by the logical connectors OR or AND. Note that these logical connectors must always be written in capital letters.
+
+Although not very well known, it is also valid the advanced query of Twitter.
+
+![advanced_search](https://user-images.githubusercontent.com/306173/29719466-6c38dfac-89b6-11e7-8a1a-d289c94137c3.png)
+
 
 #### On real time
 
