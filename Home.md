@@ -1,5 +1,5 @@
+[TOC]
 # Welcome to t-hoarder_kit wiki!
-
 ## About t-hoarder_kit
 
 It's a basic set of tools to get Twitter information and process it.
@@ -95,6 +95,8 @@ A comma-separated list of phrases which will be used to determine what Tweets wi
 To know all the filtering criteria of tweets it is recommended to read [this document of the Twitter API](https://dev.twitter.com/streaming/overview/request-parameters#track)
 
 ### Generate relations graph 
+T-hoarder_kit generates files in   [gdf format](https://gephi.org/users/supported-graph-formats/gdf-format/) that can be processed with [Gephi](https://gephi.org/). In the future will include [adjacency matrix format](https://en.wikipedia.org/wiki/Adjacency_matrix)  and the  [.NET format](https://gephi.org/users/supported-graph-formats/pajek-net-format/) of [Pajek](http://mrvar.fdv.uni-lj.si/pajek/)
+
 
 #### Generate the declared relations 
 
