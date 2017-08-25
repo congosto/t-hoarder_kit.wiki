@@ -35,16 +35,18 @@ In some cases there may be data that are not relevant and always have the same v
 The fields **net** and **relation** are associated to the connections between users, which may not exist according to the type of information that has been requested.
 
 #### Profile
-Given a list of users, it is possible to obtain their proofiles. The **net** and **relation** fields in this case always have the same value. **Net** will be the screen name and **relation** will contain root...
+Given a list of users it is possible to download their profiles. In this case there is no connection information between them and the **net** and **relation** fields will always have the same value.
 
 #### Followers
-
-Given a list of users, it is possible to obtain the profiles of their followers timestamp: Id user, screen_name, num. followers, num. following, num, statuses, num. lists, join date, name, time zone, location, web, avatar, bio, timestamp
+Given a list of users it is possible to download the profiles of their followers. In this case there is a type of connection link. The value of **relation** will be "follower" and **net** will indicate which user are followers.
 
 #### Following
+Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** will indicate the user who is following them.
 
 #### Relations
+![followers-following](https://user-images.githubusercontent.com/306173/29712684-4f39a848-899b-11e7-97be-8728a1d9a2d4.jpg)
 
+Given a list of users it is possible to download the profiles of their followers and those who are following. When a user is given the two relations "followed" and "following" then the relationship is called "friend". In this case the value of **relation** can be "follower", "following" or "friend" and **net** will indicate which user is follower, following or friend.
 #### Tweets
 
 #### H_index
