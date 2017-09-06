@@ -16,7 +16,7 @@ It is necessary to install the git application to have a version control that al
 ### Windows environment
 The application is available at [Downloading Git](https://git-scm.com/download/win)
 
-Select the default options offered by the installer program. Above all you have to check "use Git fron de Windows Command promt"
+Select the default options offered by the installer program. Above all you have to check "use Git from de Windows Command promt"
 
 ![git](https://user-images.githubusercontent.com/306173/29729377-2839d13c-89dc-11e7-8d8b-afcc31e4ca72.PNG)
 
@@ -52,7 +52,7 @@ This command starts the Python interpreter and indicates which is the default ve
 
       $ Python 2.7.12 (default, Nov 19 2016, 06:48:10)
 
-If the default version was 3.x it would have to be changed to 2.12 or higher. If the default version lower than 2.12 would have to install an updated version of Python or upgrade the linux distrubution
+If the default version was 3.x it would have to be changed to 2.12 or higher. If the default version is lower than 2.12 you would have to install an updated version of Python or upgrade the linux distribution
 
 ## Tweepy
 
