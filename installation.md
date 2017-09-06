@@ -1,4 +1,4 @@
-**SUMARY**
+**SUMMARY**
 * [Install t-hoarder_kit](#install-t-hoarder_kit)
   * [Windows environment](#windows-environment)
   * [Linux environment](#linux-environment)
@@ -24,7 +24,7 @@
 
 ![variables de entorno_2](https://user-images.githubusercontent.com/306173/29732230-fa43df32-89e7-11e7-9a87-2b052e5b64a2.PNG)
 
-- Include in the PATH environment variable the directory where the t-hoarder_kit scripts are installed. For example if t-hoarder_kit was installed from D:\ we should add it to the variable D:\t-hoarder_kit\scripts. Be very careful with the syntax, when adding a directory to the PATH environment variable must end in: if it is added by the left or start with: if it is added by the right. The symbol: serves to separate directories and if the syntax is incorrect some programs can not be found by Windows.
+- Include in the PATH environment variable the directory where the t-hoarder_kit scripts are installed. For example if t-hoarder_kit was installed from D:\ we should add it to the variable D:\t-hoarder_kit\scripts. Be very careful with the syntax, when adding a directory to the PATH environment variable.It must end in: if it is added by the left or start with: if it is added by the right. The symbol: serves to separate directories and if the syntax is incorrect some programs can not be found by Windows.
 
 ![variables de entorno_3](https://user-images.githubusercontent.com/306173/29732350-87cb0ba0-89e8-11e7-8ef6-f31711743a10.PNG)
 
