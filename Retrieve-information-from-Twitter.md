@@ -95,4 +95,4 @@ Although not very well known, it is also valid the advanced query of Twitter.
 
 A comma-separated list of phrases which will be used to determine what Tweets will be delivered on the stream. A phrase may be one or more terms separated by spaces, and a phrase will match if all of the terms in the phrase are present in the Tweet, regardless of order and ignoring case. By this model, you can think of commas as logical ORs, while spaces are equivalent to logical ANDs (e.g. ‘the twitter’ is the AND twitter, and ‘the,twitter’ is the OR twitter).
 
-To know all the filtering criteria of tweets it is recommended to read [this document of the Twitter API](https://dev.twitter.com/streaming/overview/request-parameters#track)
+To know all the filtering criteria of tweets it is recommended to read [this document on the Twitter API](https://dev.twitter.com/streaming/overview/request-parameters#track)
