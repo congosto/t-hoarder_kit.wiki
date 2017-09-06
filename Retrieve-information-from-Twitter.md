@@ -1,4 +1,4 @@
-**SUMARY**
+**SUMMARY**
 * [Get users access token](#get-users-access-token)
 * [Get user's information](#get-users-information)
   * [Profiles](#profiles)
@@ -9,17 +9,17 @@
   * [H-index](#h-index)
 * [Get tweets](#get-tweets)
   * [Make a query on Twitter](#make-a-query-on-twitter)
-  * [Get tweets on real time](#get-tweets-on-real-time)
+  * [Get tweets in real time](#get-tweets-on-real-time)
 
 ### Get users access token
 
-The Twitter API uses [OAuth protocol](https://en.wikipedia.org/wiki/OAuth), a standard delegated access protocol. This implies that access has to be done through one app-user pair. Access token are obtained when a user gives   permission to an application to access the Twitter API through it.
+The Twitter API uses [OAuth protocol](https://en.wikipedia.org/wiki/OAuth), a standard delegated access protocol. This implies that access has to be done through one app-user pair. Access token is obtained when a user gives   permission to an application to access the Twitter API through it.
 
 [Learn more about how to create an app to access the Twitter API](Learn-more-about-how-to-create-an-app) 
 
 ![access_token](https://user-images.githubusercontent.com/306173/29621918-57263adc-8822-11e7-9f05-ec045e4d9541.png)
 
-The t-hoarder_kit scripts can be run in parallel. For each of the instances one app-user pair is needed. This can be solved by having many apps and one user or having one app and multiple users. In both cases the app-user pair is needed to obtain the access token. The maximum number of parallel operations that can be executed will be the number of access token available
+The t-hoarder_kit scripts can be run in parallel. For each of the instances one app-user pair is needed. This can be solved by having many apps and one user or having one app and multiple users. In both cases the app-user pair is needed to obtain the access token. The maximum number of parallel operations that can be executed will be the number of access tokens available
 
 ![access_token_tipos](https://user-images.githubusercontent.com/306173/29627258-ce4fa77e-8831-11e7-8673-0a5a55ae6800.png)
 
@@ -29,9 +29,9 @@ With t-hoarder_kit you can get as many access token as app-user pairs as availab
 
 T-hoarder_kit can obtain from users their profile, their relationships, their tweets or their impact capacity.
 
-Data is delivered in tab-separated text format. This makes it easier to read and import into spreadsheets.
+Data is delivered in tab-separated text format. This makes it easier to read and import on spreadsheets.
 
-In some cases there may be data that are not relevant and always have the same value. This is due to compatibility reasons for future processing. This occurs with user profile data:
+In some cases there may be data that is not relevant and always has the same value. This is due to compatibility reasons for future processing. This occurs with user profile data:
 
         Id user, screen_name, net, relation, num. Followers, num. Following, num, statuses, num. Lists, join date, name, time zone, location, web, avatar, bio, timestamp.
 
@@ -44,7 +44,7 @@ Given a list of users it is possible to download their profiles. In this case th
 Given a list of users it is possible to download the profiles of their followers. In this case there is a type of connection link. The value of **relation** will be "follower" and **net** who is following.
 
 #### Following
-Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** who is his follower.
+Given a list of users it is possible to download the profiles which they are following. In this case there is a type of connection link.  The value of **relation** will be "following" and **net** who is their follower.
 
 #### Relations
 ![followers-following](https://user-images.githubusercontent.com/306173/29712684-4f39a848-899b-11e7-97be-8728a1d9a2d4.jpg)
@@ -61,7 +61,7 @@ This method is very useful to analyse the users's activity and impact, thanks to
 
 #### H-index
 
-The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about h-index pulsar [aquí](https://en.wikipedia.org/wiki/H-index)
+The h-index is an author-level metric that attempts to measure both the productivity and citation impact of the publications of a scientist or scholar. To know more about h-index click [aquí](https://en.wikipedia.org/wiki/H-index)
 
 ![h_index](https://user-images.githubusercontent.com/306173/29713211-de106186-899d-11e7-895e-fc19b08e7a57.png)
 
@@ -73,15 +73,15 @@ For example, if a user has an h-index of 40, it indicates that he has at least 4
 
 With t-hoarder_kit you can retrieve tweets containing a set of keywords. This can be done in two ways: by making a Twitter query or capturing them in real time. In both cases the output format will be the same.
 
-The Twitter API has a time constraint for retrieving tweets. Through its Gnip service it is possible to overcome this limitations but it is a payment option (quite expensive).
+The Twitter API has a time constraint for retrieving tweets. Through its Gnip service it is possible to overcome this limitation but it is a payment option (quite expensive).
 
 ![ratelimit](https://user-images.githubusercontent.com/306173/29718023-a4e2c50c-89b1-11e7-966e-9fcfdde17251.PNG)
 
-When downloading a user's tweets the time restriction depends on their activity. For example, a user who publishes 400 tweets per day will be able to recover 8 days ago while a user who publishes on average 4 tweets a day could recover almost two years ago.
+When downloading a user's tweets the time restriction depends on their activity. For example, a user who publishes 400 tweets per day will be able to recover the last 8 days while a user who publishes on average 4 tweets a day could recover almost the last two years.
 
 If you make a Twitter query (using the REST API, method SEARCH) you will get the tweets from a week back.
 
-In the case of obtaining the tweets in real time (using the Streaming API), the data are collected continuously from the moment they are requested
+In the case of obtaining the tweets in real time (using the Streaming API), the data is collected continuously from the moment it is requested
 
 #### Make a query on Twitter
 The way to perform the queries is the same that is done in the web interface of Twitter. The most common is to query for a set of words separated by the logical connectors OR or AND. Note that these logical connectors must always be written in capital letters.
@@ -91,7 +91,7 @@ Although not very well known, it is also valid the advanced query of Twitter.
 ![advanced_search](https://user-images.githubusercontent.com/306173/29719466-6c38dfac-89b6-11e7-8a1a-d289c94137c3.png)
 
 
-#### Get tweets on real time
+#### Get tweets in real time
 
 A comma-separated list of phrases which will be used to determine what Tweets will be delivered on the stream. A phrase may be one or more terms separated by spaces, and a phrase will match if all of the terms in the phrase are present in the Tweet, regardless of order and ignoring case. By this model, you can think of commas as logical ORs, while spaces are equivalent to logical ANDs (e.g. ‘the twitter’ is the AND twitter, and ‘the,twitter’ is the OR twitter).
 
